@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    font-family: sans-serif;
+    margin-bottom: 10px;
+}
+
+body {
+    background: #f0f0f0;
+    color: #333;
+    font-family: sans-serif;
+}
+
+button {
+    margin-top: 15px;
+    padding: 8px 16px;
+    border: 1px solid #008080;
+    background: #008080;
+    color: white;
+}
+
+footer {
+    background: #008080;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+a {
+    color: #008080;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.header {
+    background: #008080;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    display: block;
+}
+
+.nav-list {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.nav-item {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.nav-item a {
+    color: white;
+    display: inline;
+}
+
+.welcome {
+    background: #20b2aa;
+    color: white;
+    text-align: center;
+    padding: 50px 10px;
+}
+
+.courses {
+    text-align: center;
+}
+
+.course-card {
+    display: inline-block;
+    width: 250px;
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid gray;
+    background: white;
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: tomato;
+    color: white;
+    padding: 4px 8px;
+}
+
+.campus {
+    position: relative;
+    height: 200px;
+}
+
+.image-box {
+    width: 350px;
+    height: 150px;
+    background: silver;
+    border: 1px solid gray;
+    line-height: 150px;
+    text-align: center;
+}
+
+.contact-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: tomato;
+    color: white;
+    padding: 10px 15px;
+    z-index: 5;
+}
+
+#notice-board {
+    height: 100px;
+    overflow: scroll;
+    background: white;
+    padding: 15px;
+    border: 1px solid gray;
+}
+
+#campus-info {
+    position: absolute;
+    top: 100px;
+    left: 200px;
+    background: #008080;
+    color: white;
+    padding: 15px;
+    z-index: 2;
+}
